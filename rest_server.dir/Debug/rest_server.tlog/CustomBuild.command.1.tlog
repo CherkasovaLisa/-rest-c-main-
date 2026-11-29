@@ -1,0 +1,10 @@
+^C:\USERS\MY COMPUTER\ONEDRIVE\ДОКУМЕНТЫ\УЧЁБА\ИНФ БЕЗОПАСНОСТЬ\REST-C-MAIN--\REST-C-MAIN\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/My Computer/OneDrive/Документы/Учёба/инф безопасность/rest-c-main--/rest-c-main" "-BC:/Users/My Computer/OneDrive/Документы/Учёба/инф безопасность/rest-c-main--/rest-c-main" --check-stamp-file "C:/Users/My Computer/OneDrive/Документы/Учёба/инф безопасность/rest-c-main--/rest-c-main/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
